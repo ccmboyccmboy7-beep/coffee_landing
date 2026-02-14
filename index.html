@@ -1,91 +1,384 @@
 <!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
-    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
-    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
 
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Clicker+Script&family=Manrope:wght@200..800&family=Poppins:wght@200;300;400;500;600;700;800;900&family=Sansita+Swashed:wght@300..900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+    </style>
+  </head>
 
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
+  <body class="font-['Playfair_Display'] capitalize ">
+    <header
+      class="bg-[url('/image/Hero_bg.png')] bg-cover bg-top min-h-dvh flex flex-col relative"
+    >
+      <div
+        class="absolute inset-0 bg-gradient-to-r from-black/80 md:via-black/60 lg:via-black/40 via-black/40 md:to-black/10 to-black/70"
+      ></div>
 
-  <!-- Google Fonts -->
- <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Clicker+Script&family=Merriweather:wght@300..900&family=Playfair+Display:wght@400..900&family=Poppins:wght@100..900&display=swap"
-    rel="stylesheet">
-</head>
-
-<body class="font-['Playfair_Display']">
- 
-    <header class="bg-[url('./image/Hero_bg.png')] bg-cover min-h-dvh flex flex-col relative ">
-      <div class=" absolute inset-0 bg-gradient-to-r from-black/80 via-black/40  to-black/10 "> </div>
-
-
-        <nav class="text-white flex justify-between items-center  px-3 py-8 z-10  md:px-12  xl:px-16 ">
-          <a class="font-['Clicker_Script'] text-4xl hover:text-[#F9C06A]" href="/index.html">Baar Bun</a>
-          <ul class=" gap-10 text-xs hidden  md:flex">
-            <a href="#">
-              <li class="hover:text-[#F9C06A]">Home</li>
-            </a>
-            <a href="#">
-              <li class="hover:text-[#F9C06A]">Menu</li>
-            </a>
-            <a href="#">
-              <li class="hover:text-[#F9C06A]">About Us</li>
-            </a>
-            <a href="#">
-              <li class="hover:text-[#F9C06A]">Contact Us</li>
-            </a>
-          </ul>
-          <div class="flex gap-6 items-baseline" >
-            <a class="hover:text-[#F9C06A] text-xs hidden md:flex"  href="#">SignIn</a>
-            <a class="hover:text-[#F9C06A] hover:border-2 hover:bg-transparent hover:border-[#F9C06A] hover:font-bold hover:rounded-3xl inline-block  text-black     bg-[#F9C06A] rounded-3xl py-2 px-5 tracking-wider md:py-3 md:px-7 " href="#">SignUp</a>
-          </div>
-          <div class="hidden hover:text-[#F9C06A]">
-            <i class="fa-solid fa-bars"></i>
-          </div>
-        </nav>
-        <section class="grow flex   items-center text-white  z-10 px-3  md:px-12 xl:px-16 ">
-          <div class="flex flex-col items-start gap-8">
-            <p class="font-medium">Subaxdaada annagaa kuu agaasinnay oo</p>
-          <h1 class="font-['Clicker_Script']  font-semibold text-8xl md:text-9xl">Coffee</h1>
-          <p class="max-w-[50ch] leading-relaxed  ">Waxa habboon inaad maalinta ku bilowdo koob bun ah.dhadhami dhadhanka ugu fiican bun aad abid dhadhamiso. Waxaan siinnaa waxa ugu wanaagsan dhammaan macaamiisheenna.</p>
-           <a class="inline-block hover:text-[#F9C06A] hover:font-bold hover:bg-transparent hover:border-2 hover:border-[#F9C06A] hover:rounded-3xl px-7 py-3  bg-[#F9C06A] text-black rounded-3xl " href="#" >Hadda dalbo</a>
-          </div>
-        </section>
-
-     
+      <nav
+        class="text-white flex justify-between items-center px-3 py-8 z-10 md:px-12 xl:px-16 h-28"
+      >
+        <div class="font-['Clicker_Script'] font-normal text-4xl">
+          <a class="hover:text-[#F9C06A] transition-colors" href="/index.html"
+            >Baar Bun</a
+          >
+        </div>
+        <ul class="gap-10 text-xs hidden md:flex">
+          <a href="#">
+            <li class="hover:text-[#F9C06A]">Home</li>
+          </a>
+          <a href="#">
+            <li class="hover:text-[#F9C06A]">Menu</li>
+          </a>
+          <a href="#">
+            <li class="hover:text-[#F9C06A]">About Us</li>
+          </a>
+          <a href="#">
+            <li class="hover:text-[#F9C06A]">Contact Us</li>
+          </a>
+        </ul>
+        <div class="flex gap-6 items-baseline">
+          <a class="hover:text-[#F9C06A] text-xs hidden md:flex" href="#"
+            >SignIn</a
+          >
+          <a
+            class="hover:text-[#F9C06A] hover:border-2 hover:bg-transparent hover:border-[#F9C06A] font-medium hover:rounded-3xl inline-block text-black bg-[#F9C06A] rounded-3xl text-sm py-2 px-5 tracking-wider"
+            href="#"
+            >SignUp</a
+          >
+        </div>
+       
+      </nav>
+      <section
+        class="grow flex items-center text-white z-10 px-3 md:px-12 xl:px-16"
+      >
+        <div class="flex flex-col items-start gap-8 ">
+          <p class="font-medium">Subaxdaada annagaa kuu agaasinnay oo</p>
+          <h1
+            class="font-['Clicker_Script'] font-semibold text-8xl md:text-9xl"
+          >
+            Coffee
+          </h1>
+          <p class="max-w-[50ch] leading-relaxed ">
+            Waxa habboon inaad maalinta ku bilowdo koob bun ah.dhadhami
+            dhadhanka ugu fiican bun aad abid dhadhamiso. Waxaan siinnaa waxa
+            ugu wanaagsan dhammaan macaamiisheenna.
+          </p>
+          <a
+            class="inline-block hover:text-[#F9C06A] hover:font-semibold hover:bg-transparent hover:border-2 hover:border-[#F9C06A] hover:rounded-3xl px-5 py-2 bg-[#F9C06A] text-black rounded-3xl"
+            href="#"
+            >Hadda dalbo</a
+          >
+        </div>
+      </section>
     </header>
     <main>
-      <section class="mt-10  px-3   lg:px-12 xl:px-16">
-       <div class="  px-5 text-start   flex flex-col justify-start items-start md:flex-row md:justify-between  md:items-center  ">
-         <article class="space-y-6">
-          <h2 class="text-[#603809] font-bold text-2xl">Baro bunka ugu fiican</h2>
-          <p class="min-w-[28ch] sm:max-w-[50ch]   leading-relaxed ">Bar Bun waa madal kuu diyaarisay bun tayo leh oo kor u qaada wax-qabadkaaga, dhisana niyaddaada. Inaad koob bun ah cabto waa wax san, laakiin inaad koob bun dhab ah ka cabto Bar Bun waa wax ka sii weyn. Shaki kuma jiro inaad ku raaxaysan doonto bunkan si ka duwan kuwii aad horay u dhadhamisay.</p>
-          <a class="inline-block hover:text-[#F9C06A] hover:border-2 hover:bg-transparent hover:border-black hover:rounded-3xl px-7 py-3  bg-[#F9C06A] text-black rounded-3xl " href="#" >Learn More</a>
-        </article>
-        <figure class="h-full">
-          <img class="w-full h-full bg-cover"  src="./image/Mask group.png" alt="">
+      <section class="mt-10 px-3 lg:px-12 xl:px-16">
+        <div
+          class="px-5 text-start flex flex-col justify-start items-start md:flex-row md:justify-between md:items-center"
+        >
+          <article class="space-y-6">
+            <h2
+              class="text-[#603809] font-bold md:text-4xl text-2xl "
+            >
+              Baro bunka ugu fiican
+            </h2>
+            <p
+              class="min-w-[28ch] sm:max-w-[50ch] leading-relaxed  font-thin text-gray-700 text-sm"
+            >
+              Baar Bun waa madal kuu diyaarisay bun tayo leh oo kor u qaada
+              wax-qabadkaaga, dhisana niyaddaada. Inaad koob bun ah cabto waa
+              wax san, laakiin inaad koob bun dhab ah ka cabto Baar Bun waa wax
+              ka sii weyn. Shaki kuma jiro inaad ku raaxaysan doonto bunkan si
+              ka duwan kuwii aad horay u dhadhamisay.
+            </p>
+            <a
+              class="inline-block hover:text-black hover:border-2 hover:bg-[#ffeed8] hover:border-black hover:rounded-3xl px-5 py-2 bg-[#F9C06A] text-black rounded-3xl"
+              href="#"
+              >Learn More</a
+            >
+          </article>
+          <figure class="h-full">
+            <img
+              class="w-full h-full bg-cover"
+              src="./image/Mask group.png"
+              alt=""
+            />
+          </figure>
+        </div>
+      </section>
+      <section
+        class="relative px-3 lg:px-12 xl:px-16 mt-[5.7rem] pt-4 flex flex-col items-center space-y-5"
+      >
+        <img
+          class="absolute lg:-left-10 lg:-top-[13rem] md:-left-36 md:-top-48 sm:-left-10 sm:-top-[13rem] -left-48 -top-[12rem]"
+          src="image/postion1.png"
+          alt=""
+        />
+        <h2 class="text-[#603809] font-bold md:text-4xl text-2xl  md:flex hidden">
+          kaalay oo Ku baashaal bun cusub
+        </h2>
+        <h2 class="text-[#603809] font-bold md:text-4xl text-2xl  md:hidden flex">
+          nala tijaab bun cusub
+        </h2>
+        <p class="text-gray-700 text-sm text-center">
+          Baadh Bilicda Bunka Mar walba koob mudan Maamuus iyo Midab cusub
+        </p>
+        <div class=" grid md:grid-cols-4 sm:grid-cols-2 gap-x-2 gap-y-10">
 
-
-        </figure>
-       </div>
+          <div class="flex flex-col items-center border border-[#F9C06A] bg-[#ffeed8]   hover:bg-[#d5ab73bf] hover:scale-105 transition-all duration-300 ease-in-out  space-y-2  relative pb-7 ">
+            <img class="max-w- h-auto"" src="/image/img1.png" alt="" />
+            <h5 class="font-bold text-xl text-[#6d3912]">Cappuccino</h5>
+          <p class="text-gray-700">Coffee 50% | Milk 50%</p>
+          <p class="font-bold text-xl text-[#6d3912]">$1.50</p>
+          <a
+            class="inline-block hover:text-black hover:font-semibold hover:bg-[#ffeed8] hover:border-2 hover:border-[#F9C06A] hover:rounded-3xl px-3 py-2 bg-[#F9C06A] text-black rounded-3xl absolute -bottom-5"
+            href="#"
+            >Hadda dalbo</a
+          >
+          </div>
+          <div class="flex flex-col items-center border-2 border-[#f9c06a7b] bg-[#ffeed8]   hover:bg-[#d5ab73bf] hover:scale-105 transition-all duration-300 ease-in-out space-y-2  relative pb-7">
+            <img class="max-w- h-auto"" src="/image/img2.png" alt="" />
+             <h5 class="font-bold text-xl text-[#6d3912]">Chai Latte</h5>
+          <p class="text-gray-700">Coffee 50% | Milk 50%</p>
+          <p class="font-bold text-xl text-[#6d3912]">$1.50</p>
+          <a
+            class="inline-block hover:text-black hover:font-semibold hover:bg-[#ffeed8] hover:border-2 hover:border-[#F9C06A] hover:rounded-3xl px-3 py-2 bg-[#F9C06A] text-black rounded-3xl absolute -bottom-5"
+            href="#"
+            >Hadda dalbo</a
+          >
+          </div>
+          <div class="flex flex-col items-center border-2 border-[#f9c06a7b] bg-[#ffeed8]   hover:bg-[#d5ab73bf] hover:scale-105 transition-all duration-300 ease-in-out  space-y-2  relative pb-7">
+          <img class="max-w- h-auto"" src="/image/img3.png" alt="" />
+           <h5 class="font-bold text-xl text-[#6d3912]">Macchiato</h5>
+          <p class="text-gray-700">Coffee 50% | Milk 50%</p>
+          <p class="font-bold text-xl text-[#6d3912]">$1.50</p>
+          <a
+            class="inline-block hover:text-black hover:font-semibold hover:bg-[#ffeed8]  hover:border-2 hover:border-[#F9C06A] hover:rounded-3xl px-3 py-2 bg-[#F9C06A] text-black rounded-3xl absolute -bottom-5"
+            href="#"
+            >Hadda dalbo</a
+          >
+        </div>
+        <div class="flex flex-col items-center border-2 border-[#f9c06a7b] bg-[#ffeed8]   hover:bg-[#d5ab73bf] hover:scale-105 transition-all duration-300 ease-in-out  space-y-2  relative pb-7">
+          <img class="max-w- h-auto" src="/image/img4.png" alt="" />
+          <h5 class="font-bold text-xl text-[#6d3912]">Expresso</h5>
+          <p class="text-gray-700">Coffee 50% | Milk 50%</p>
+          <p class="font-bold text-xl text-[#6d3912]">$1.50</p>
+          <a
+            class="inline-block hover:text-black hover:font-semibold hover:bg-[#ffeed8]  hover:border-2 hover:border-[#F9C06A] hover:rounded-3xl px-3 py-2 bg-[#F9C06A] text-black rounded-3xl absolute -bottom-5"
+            href="#"
+            >Hadda dalbo</a
+          >
+        </div>
+        </div>
      
+         
         
       </section>
-      
+      <section class="md:mt-28  my-16 px-3  relative lg:px-12 xl:px-16 pt-4 flex flex-col text-center overflow-hidden ">
+           <img
+          class="absolute lg:-top-24 md:-top-24 -top-16 lg:-right-16  -right-[5rem] md:h-48 lg:h-58 sm:h-32  h-24  w-auto"
+          src="image/postion2.png"
+          alt=""
+        />
+        <h2 class="text-[#603809] font-bold md:text-4xl text-2xl  ">
+          Maxaynu Gaar u nahay?
+        </h2>
+        <p class="text-gray-700 text-sm my-4 ">Ma ahan Bun kaliya, waa Bilicda Maalintaada!</p>
+           <div class="grid md:grid-cols-4 grid-cols-2 gap-x-2 gap-y-10">
 
+ <div class="flex flex-col items-center border-2 border-[#f9c06a7b] bg-[#ffeed8]   hover:bg-[#d5ab73bf]   space-y-2  relative py-10">
+          <img src="/image/coffee-1.png" alt="" />
+          <h3 class="font-bold md:text-2xl text-[#603809]  ">Bunka Soocan</h3>
+       
+          <p class="text-gray-700">Waa bun bixiya dhadhan weyn</p>
+    
+      </div>
+      <div class="flex flex-col items-center border-2 border-[#f9c06a7b] bg-[#ffeed8]   hover:bg-[#d5ab73bf]   space-y-2  relative py-10">
+          <img src="/image/coffee_2.png" alt="" />
+           <h3 class="font-bold text-2xl text-[#603809]  ">High Quality</h3>
+       
+          <p class="text-gray-700">Waxaan bixinaa tayada <br>
+ ugu sarraysa</p>
+    
+      </div>
+      <div class="flex flex-col items-center border-2 border-[#f9c06a7b] bg-[#ffeed8]   hover:bg-[#d5ab73bf]  space-y-2  relative py-10">
+          <img src="/image/coffee-3.png" alt="" />
+           <h3 class="font-bold md:text-2xl text-[#603809]  ">Baaxad weyn</h3>
+       
+          <p class="text-gray-700">Bun ka duwan kuwii <br>
+aad aragtay</p>
+    
+      </div>
+      <div class="flex flex-col items-center border-2 border-[#f9c06a7b] bg-[#ffeed8]   hover:bg-[#d5ab73bf] space-y-2  relative py-10">
+          <img src="/image/coffee_4.png" alt="" />
+           <h3 class="font-bold md:text-2xl text-[#603809]  ">Qiimo jaban</h3>
+       
+          <p class="text-gray-700">Qiimaha Bunkeenu waa
+ mid la awoodi karo</p>
+    
+      </div>
+      </div>
+      <div class="flex flex-col items-center ">
 
-    </main>
+        <p class="text-gray-700 text-sm mt-8  ">	Fikrad kasta oo weyn, waxaa ka horreeya koob Bun ah. aan kugu caawino guushaada!</p>
+        <h3 class="font-bold md:text-2xl text-[#603809] mt-1 mb-3 ">maanta ka bilaw.</h3>
+        <a
+        class="inline-block  hover:font-semibold hover:bg-transparent hover:border-2 hover:border-[#F9C06A] hover:rounded-3xl px-5 py-2 bg-[#F9C06A] text-black rounded-3xl"
+        href="#"
+        >join us</a
+        >
+      </div>
+     
+      </section>
+      <section class="bg-[url('image/bg-2.png')] bg-right-top  relative text-white py-10  px-3 lg:px-12 xl:px-16 pt-4  mb-20  overflow-hidden">
+        <div class="absolute inset-0 bg-[#603709cf] z-0"></div>
+        <div class="absolute bottom-0 lg:right-0  -right-20 z-10 "><img src="/image/postion3.png" alt=""></div>
+        <div class="flex  flex-col md:flex-row justify-between gap-y-12  relative  items-center z-20 ">
+
+          <div class="flex items-center md:items-start flex-col">
+            <h2 class=" font-bold md:text-4xl text-2xl  leading-loose lg:flex hidden">Hel fursad aad ku darento <br>Aroor aad u Qurux badan </h2>
+             
+            <h2 class=" font-bold md:text-4xl text-2xl  lg:hidden flex ">nalatijaabi bun macan</h2>
+            <p class="mb-4 mt-6 text-center sm:text-left">Waxan kuu haynaa fursad gaar ah si aad <br> u dhadhamiso coffee aad jeclan donto</p>
+              <a
+              class="inline-block text-gray-700 hover:text-[#F9C06A] hover:font-semibold hover:bg-transparent hover:border-2 hover:border-[#F9C06A] hover:rounded-3xl px-5 py-2 bg-[#F9C06A]  rounded-3xl"
+              href="#"
+              >hada dalbo</a
+              >
+            </div>
  
+ <div>
+
+  <img class=" object-cover" src="/image/cup.png" alt="cup">
+ </div>
+  </div>
+      </section>
+      <section class="text-center  mb-16 relative px-3 lg:px-16 xl:px-20">
+
+        <h2 class="text-[#603809] font-bold md:text-4xl text-2xl "> falcelinta macamiisha bunkeyna</h2>
+        <p class="text-gray-700 text-sm mt-2 ">Macamiisheenu waxay nagu ammaanaan hadalo aad u qurux badan</p>
+        <div class="relative bg-[#f1cd9737] py-28 md:px-9 px-1 mt-10 border border-[#f9c06a7b] lg:mx-28 md:mx-14  mx-1 flex flex-col  items-center">
+          <img class="absolute md:left-9  md:top-9 top-5" src="image/“.png" alt="">
+          <div class="bg-[#F9C06A] px-4 py-4 rounded-xl -left-1 absolute top-1/2 -translate-x-1/2 md:flex hidden  "><img src="image/Group 40.png" alt=""></div>
+          <div class="bg-[#F9C06A] px-4 py-4 rounded-xl -right-14 absolute top-1/2 -translate-x-1/2 md:flex hidden "><img src="image/Group 41.png" alt=""></div>
+          
+          <p class="max-w-[78ch] text-sm leading-relaxed  text-gray-700 mx-auto text-center">
+
+           Haddii aad tahay qof si dhab ah u qaddariya coffee tayada leh, halkan waa meesha aad raadinaysay. Markii ugu horreysay ee aan booqday website-kan, waxaan la yaabay sida ay u fududahay in la kala doorto noocyada kala duwan ee bunka. Kafeega aan dalbaday wuxuu ahaa mid si heer sare ah loo diyaariyay, carafisadiisuna waxay buuxisay guriga oo dhan isla markii aan weelka furay. Ma ahan oo kaliya dhadhanka, laakiin waa khibrad dhan oo ku xireysa beerihii ugu fiicnaa ee dunida kafeega laga soo saaro. Waxaan hubaal ahaan dhihi karaa website-kan wuxuu wax weyn ka beddelay qaabka aan u bilaabo subaxdayda, waxaana kula talinayaa qof kasta oo raba inuu dareemo dhadhan dhab ah oo kafee.
+          </p>
+
+ <h3 class="font-bold text-2xl text-[#603809] mt-8 mb-2  ">Jonny Thomas</h3>
+ <p class="text-gray-700">Project Manager</p>
+ <img class="absolute -bottom-[4.5rem]" src="/image/Rectangle 9 (3).png" alt="">
+
+        </div>
+      </section>
+     
+      
+    </main>
+    <footer class="mt-24 relative">
+       <img class="z-10 absolute top-24 left-0 lg:w-72 md:w-40 md:flex hidden" src="image/postion4.png" alt="">
+         <img class="z-10 absolute top-24 right-0 lg:w-72 md:w-40 md:flex hidden" src="image/postion5.png" alt="">
+        <section class="relative text-white py-10  px-3 lg:px-12 xl:px-16 overflow-hidden bg-[url('image/bg-2.png')] bg-right-top">
+           <div class="absolute inset-0 bg-[#613604c2] z-0"></div>
+        
+       
+          <div class="z-10 flex flex-col items-center relative py-12 overflow-hidden">
+            
+            <h2 class="font-bold md:text-4xl text-2xl ">
+              emailkaga halkan noogu reeb
+            </h2>
+            <p class="max-w-[78ch] text-sm leading-relaxed text-white mt-4 ">si uusan ku dhaafin dalabyada khaaska ah ee aan bixinno.</p>
+            <form  action="#" class="relative mt-3">
+              <input class=" md:w-[24rem] w-64 px-2 py-[6px] outline-none text-black text-sm rounded-l rounded-r" type="email" name="" id="email" placeholder="Enter your mail" required>
+              <button type="submit" class="px-2 py-1 bg-[#F9C06A] text-[#603809] absolute right-0  rounded-r">
+                Subscribe
+              </button>
+            </form>
+          </div>
+        </section>
+      <section class="relative bg-[url('image/fotter_image.png')] text-white px-3 md:px-12 xl:px-16 pt-44 pb-12 bg-center overflow-hidden">
+       
+       <div class="absolute inset-0 bg-gradient-to-b from-[#40270b]  to-[#6a300acb] z-0"></div>
+        
+<ul class="grid md:grid-cols-4 sm:grid-cols-2  grid-cols-1   md:items-center md:gap-16 gap-10 s relative z-20  text-xs">
+
+  <li>
+    
+    <h3 class="font-bold md:text-3xl  font-['Clicker_Script'] ">Baar bun</h3>
+    <p class="max-w-[25ch] leading-relaxed  mt-5 mb-3">
+    
+
+   waxan bixina adeeg hufan iyo cabitaanno kala duwan oo laga soo diyaariyay bunka ugu fiican suuqa. 
+   Nagala soo biir adduunka kafeega ee aan u dhisnay si jacayl iyo xirfad ku dhex jirto."</p>
+   <div class="flex  gap-3">
+    <img src="image/Group 50.png" alt="">
+    <img src="/image/Group 51.png" alt="">
+    <img src="image/Group 52.png" alt="">
+    <img src="image/Group 53.png" alt="">
+   </div>
+  </li>
+
+  <li class="space-y-6 flex flex-col">
+    <h4 class="text-lg mb-8">About</h4>
+    <a>Menu</a>
+    <a>Features</a>
+    <a>News & Blogs</a>
+    <a>Help & Supports</a>
 
 
+  </li>
+  <li class="space-y-6 flex flex-col">
+ <h4 class="text-lg mb-8">Company</h4>
+ <a>How we work</a>
+ <a>Terms of service</a>
+ <a>Pricing</a>
+ <a>FAQ</a>
 
-</body>
+  </li>
+  <li class="space-y-6 flex flex-col">
 
+ 
+    <h4 class="text-lg mb-8"> Contact Us</h4>
+    <a class="max-w-[25ch] leading-relaxed ">c/kadir abd muhudin</a>
+    <a>+252-612-529182</a>
+    <a>
+abdulkadirabdi9182@gmail.com</a>
+    <a>www.baarbun.com</a>
+  </li>
+    
+  
+  
+</ul>
+
+     
+      
+       
+
+   
+      </section>
+    </footer>
+<h1>/h1>
+    <p>daf</p>
+  </body>
 </html>
